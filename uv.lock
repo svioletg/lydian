@@ -679,7 +679,7 @@ docs = [
 requires-dist = [
     { name = "aiohttp", specifier = ">=3.14.1" },
     { name = "certifi", specifier = ">=2026.10.19" },
-    { name = "davey", specifier = ">=0.1,<0.2" },
+    { name = "davey", specifier = ">=0.1.0,<2.0" },
     { name = "discord-py", specifier = ">=2.7.1" },
     { name = "emoji", specifier = ">=2.15.0" },
     { name = "frozendict", specifier = ">=2.4.7" },
