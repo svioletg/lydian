@@ -20,6 +20,12 @@ configured prefix accordingly.
 
 <!-- towncrier release notes start -->
 
+## [0.10.3] - 2026-11-28
+
+### Changed
+
+- Dependency `davey` pinned to a version less than 0.2.0 to fix lack of audio in VC (Rapptz/discord.py#10549)
+
 ## [0.10.2] - 2026-11-24
 
 ### Added
